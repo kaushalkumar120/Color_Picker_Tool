@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Color Picker Tool</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+<h1>🎨 Color Picker Tool</h1>
+<p>Customize background and text colors instantly</p>
+</header>
+
+<div class="controls">
+
+<div class="control-group">
+<label>Background Color</label>
+
+<div class="color-row">
+<div class="preview" id="bgPreview"></div>
+
+<input type="color" id="bgColor" value="#f8f9fa">
+
+<span id="bgHex">#F8F9FA</span>
+</div>
+
+</div>
+
+<div class="control-group">
+
+<label>Text Color</label>
+
+<div class="color-row">
+
+<div class="preview" id="textPreview"></div>
+
+<input type="color" id="textColor" value="#333333">
+
+<span id="textHex">#333333</span>
+
+</div>
+
+</div>
+
+<button id="resetBtn">Reset to Default</button>
+
+</div>
+
+<div class="preview-box">
+
+<h2>Live Preview Area</h2>
+
+<p>
+This area shows how your selected colors will look in real time.
+Use the color pickers above to customize the background and text colors.
+</p>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+ 
